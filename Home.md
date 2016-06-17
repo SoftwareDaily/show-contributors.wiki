@@ -2,8 +2,8 @@
 ## Hosts and Collaborators Wiki
 
 This wiki is for you if:
-* you are interested in hosting an episode of Software Engineering Daily
 * you have questions for the guests of Software Engineering Daily
+* you are interested in hosting an episode of Software Engineering Daily
 
 **In both cases, do the following:**  
 1. Sign up for [this Google Group](https://groups.google.com/forum/#!forum/software-daily-outlines)  
