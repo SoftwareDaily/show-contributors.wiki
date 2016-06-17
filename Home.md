@@ -15,18 +15,18 @@ This wiki is for you if:
 3. After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com
 
 ### Upcoming Shows
-KubeCloud
-Adrian Cockcroft
-Haseeb on Salary Negotiation
-Chris Halaschek
-Cassandra with Jon Haddad
-Peter Bailis
-Untapt and Fintech
-AWS with Don Pezet
-Peter Bailis
-Julius Volz
-The Art of Monitoring with James Turnbull
-Pixar in a Box with Kitt Hirasaki
-Sam Lambert on Github
-Mikael on aCast
-Nick Lee on Making iPhone Run Android
+KubeCloud  
+Adrian Cockcroft  
+Haseeb on Salary Negotiation  
+Chris Halaschek  
+Cassandra with Jon Haddad  
+Peter Bailis  
+Untapt and Fintech  
+AWS with Don Pezet  
+Peter Bailis  
+Julius Volz  
+The Art of Monitoring with James Turnbull  
+Pixar in a Box with Kitt Hirasaki  
+Sam Lambert on Github  
+Mikael on aCast  
+Nick Lee on Making iPhone Run Android  
