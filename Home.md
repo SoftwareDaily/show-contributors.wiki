@@ -12,9 +12,14 @@ This wiki is for you if:
 **If you are interested in being a host:**  
 3. After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com
 
-NOTE: If you want to add notes and comments that aren't fully formed questions, please leave COMMENTS. If you have well-formed questions, edit the document!
+Additional points:
+* If you want to add notes and comments that aren't fully formed questions, please leave _comments_.
+* If you have well-formed questions, please edit the document!
+* YouTube videos of the guest are a great source of questions
 
-### Finished Outlines
+### Finished Outlines (for examples)
+[Scalable Architecture with Lee Atchison](https://docs.google.com/document/d/1gjUnRmEfIgKPDkhJD4_wkMIrvrTwEn45PfyaEXVdsHs/edit#)
+[Kubernetes and GRPC with Sandeep Dinesh](https://docs.google.com/document/d/1BtiWrC5fCvIFz8lieGGezEUTsXu0c2rpw7Mq5qyw3d8/edit)
 
 
 ### Upcoming Shows
@@ -33,3 +38,4 @@ Pixar in a Box with Kitt Hirasaki
 Sam Lambert on Github  
 Mikael on aCast  
 Nick Lee on Making iPhone Run Android  
+[Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)
