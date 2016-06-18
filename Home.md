@@ -25,8 +25,8 @@ Recommended Strategies:
 
 
 ### Upcoming Shows
-[OSCON with Rachel Roumeliotis](https://docs.google.com/document/d/1cnLHSDR8MGI6FUCvUWfj57BF1g2Svcunu1LsrjoUxAs/edit)
-[Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)
+[OSCON with Rachel Roumeliotis](https://docs.google.com/document/d/1cnLHSDR8MGI6FUCvUWfj57BF1g2Svcunu1LsrjoUxAs/edit)  
+[Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)  
 [Adrian Cockcroft ](https://docs.google.com/document/d/1EE_MdwPF463OJIndqPEQ5Svl7OY0uw3t6_LsVX2vjOk/edit?usp=sharing)   
 [KubeCloud with Martin and Kasper](https://docs.google.com/document/d/1vTIAC02Q3KalxBbUPoEsN0mpsa7VjTHq_CKf_1ySA94/edit?usp=sharing)  
 [Salary Negotiation with Haseeb](https://docs.google.com/document/d/1e6gaRbfyl-dDXJs--qbNispMgzEtNIIq-sPRKpFY60A/edit?usp=sharing)  
