@@ -6,7 +6,7 @@ This wiki is for you if:
 * you are interested in hosting an episode of Software Engineering Daily
 
 **In both cases, do the following:**  
-1. Sign up for [this Google Group](https://groups.google.com/forum/#!forum/software-daily-outlines)  
+1. Sign up for [this Google Group](https://groups.google.com/forum/#!forum/software-daily-outlines) and [Slack Channel](http://softwaredaily.herokuapp.com/)  
 2. Check out links to outlines below, and contribute! If there is a show where the outline has not yet been started, feel free to jump on it!
 
 **If you are interested in being a host:**  
