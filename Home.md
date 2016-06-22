@@ -22,13 +22,12 @@ Recommended Strategies:
 ### Finished Outlines (for examples)
 [Scalable Architecture with Lee Atchison](https://docs.google.com/document/d/1gjUnRmEfIgKPDkhJD4_wkMIrvrTwEn45PfyaEXVdsHs/edit#)  
 [Kubernetes and GRPC with Sandeep Dinesh](https://docs.google.com/document/d/1BtiWrC5fCvIFz8lieGGezEUTsXu0c2rpw7Mq5qyw3d8/edit)
-
+[KubeCloud with Martin and Kasper](https://docs.google.com/document/d/1vTIAC02Q3KalxBbUPoEsN0mpsa7VjTHq_CKf_1ySA94/edit?usp=sharing)  
 
 ### Upcoming Shows
 [OSCON with Rachel Roumeliotis](https://docs.google.com/document/d/1cnLHSDR8MGI6FUCvUWfj57BF1g2Svcunu1LsrjoUxAs/edit)  
 [Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)  
-[Adrian Cockcroft ](https://docs.google.com/document/d/1EE_MdwPF463OJIndqPEQ5Svl7OY0uw3t6_LsVX2vjOk/edit?usp=sharing)   
-[KubeCloud with Martin and Kasper](https://docs.google.com/document/d/1vTIAC02Q3KalxBbUPoEsN0mpsa7VjTHq_CKf_1ySA94/edit?usp=sharing)  
+[Schedulers with Adrian Cockcroft ](https://docs.google.com/document/d/1EE_MdwPF463OJIndqPEQ5Svl7OY0uw3t6_LsVX2vjOk/edit?usp=sharing)   
 [Salary Negotiation with Haseeb](https://docs.google.com/document/d/1e6gaRbfyl-dDXJs--qbNispMgzEtNIIq-sPRKpFY60A/edit?usp=sharing)  
 [Pindrop Security with Chris Halaschek](https://docs.google.com/document/d/11pCHlDzKyFT-qLNVlH5V1EqSl7_LFkomb874vwh179Y/edit)  
 Cassandra with Jon Haddad  
