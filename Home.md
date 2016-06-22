@@ -21,7 +21,7 @@ Recommended Strategies:
 
 ### Finished Outlines (for examples)
 [Scalable Architecture with Lee Atchison](https://docs.google.com/document/d/1gjUnRmEfIgKPDkhJD4_wkMIrvrTwEn45PfyaEXVdsHs/edit#)  
-[Kubernetes and GRPC with Sandeep Dinesh](https://docs.google.com/document/d/1BtiWrC5fCvIFz8lieGGezEUTsXu0c2rpw7Mq5qyw3d8/edit)
+[Kubernetes and GRPC with Sandeep Dinesh](https://docs.google.com/document/d/1BtiWrC5fCvIFz8lieGGezEUTsXu0c2rpw7Mq5qyw3d8/edit)  
 [KubeCloud with Martin and Kasper](https://docs.google.com/document/d/1vTIAC02Q3KalxBbUPoEsN0mpsa7VjTHq_CKf_1ySA94/edit?usp=sharing)  
 
 ### Upcoming Shows
