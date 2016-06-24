@@ -30,7 +30,7 @@ Recommended Strategies:
 [Schedulers with Adrian Cockcroft ](https://docs.google.com/document/d/1EE_MdwPF463OJIndqPEQ5Svl7OY0uw3t6_LsVX2vjOk/edit?usp=sharing)   
 [Salary Negotiation with Haseeb](https://docs.google.com/document/d/1e6gaRbfyl-dDXJs--qbNispMgzEtNIIq-sPRKpFY60A/edit?usp=sharing)  
 [Pindrop Security with Chris Halaschek](https://docs.google.com/document/d/11pCHlDzKyFT-qLNVlH5V1EqSl7_LFkomb874vwh179Y/edit)  
-Cassandra with Jon Haddad  
+[Cassandra with Jon Haddad](https://docs.google.com/document/d/15xjUvYSI0-mumDAanOESD8CRjF15j_Cb4l2VbmwAMhs/edit#)  
 [Database Identity Crisis with Peter Bailis](https://docs.google.com/document/d/17wUa4gmEV3hiH_N437VFIjc2ZO7QrgtKWKxU6JrF3sE/edit?usp=sharing)  
 Untapt and Fintech  
 AWS with Don Pezet  
