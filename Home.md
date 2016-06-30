@@ -36,10 +36,10 @@ Recommended Strategies:
 [IoT Analytics with Mnubo's Jean Cristophe Cimono](https://docs.google.com/document/d/1K9xz8FZyqxr6s4-oCHNdpvFNJIzHIn16uKyFPxJR1uc/edit?usp=drivesdk)  
 [Pixar in a Box with Kitt Hirasaki](https://docs.google.com/document/d/1jorB5GBv9eOgirIVw2BDCoU7QmvxXSWXyHzD7I3wzkU/edit?usp=drivesdk)  
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
+[Sam Lambert on Github](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
 Untapt and Fintech  
 Peter Bailis  
 Julius Volz  
 The Art of Monitoring with James Turnbull  
-Sam Lambert on Github  
 Mikael on aCast  
 Nick Lee on Making iPhone Run Android  
