@@ -30,13 +30,14 @@ Recommended Strategies:
 [OSCON with Rachel Roumeliotis](https://docs.google.com/document/d/1cnLHSDR8MGI6FUCvUWfj57BF1g2Svcunu1LsrjoUxAs/edit)  
 [Cloud Providers with Don Pezet](https://docs.google.com/document/d/1P_ZR3CdvVr4bOMk3aiUAVMGrRf3Ros4MGTMVSjTstyI/edit?usp=drivesdk)  
 [IoT Analytics with Mnubo's Jean Cristophe Cimono](https://docs.google.com/document/d/1K9xz8FZyqxr6s4-oCHNdpvFNJIzHIn16uKyFPxJR1uc/edit?usp=drivesdk)  
+[Pixar in a Box with Kitt Hirasaki](https://docs.google.com/document/d/1jorB5GBv9eOgirIVw2BDCoU7QmvxXSWXyHzD7I3wzkU/edit?usp=drivesdk)  
+[Sam Lambert on Github](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
+
 
 ### Upcoming Shows
 [Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)   
 [Database Identity Crisis with Peter Bailis](https://docs.google.com/document/d/17wUa4gmEV3hiH_N437VFIjc2ZO7QrgtKWKxU6JrF3sE/edit?usp=sharing)  
-[Pixar in a Box with Kitt Hirasaki](https://docs.google.com/document/d/1jorB5GBv9eOgirIVw2BDCoU7QmvxXSWXyHzD7I3wzkU/edit?usp=drivesdk)  
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
-[Sam Lambert on Github](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
 Untapt and Fintech  
 Peter Bailis  
 Julius Volz  
