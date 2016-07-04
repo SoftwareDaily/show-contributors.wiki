@@ -31,7 +31,8 @@ Recommended Strategies:
 [Cloud Providers with Don Pezet](https://docs.google.com/document/d/1P_ZR3CdvVr4bOMk3aiUAVMGrRf3Ros4MGTMVSjTstyI/edit?usp=drivesdk)  
 [IoT Analytics with Mnubo's Jean Cristophe Cimono](https://docs.google.com/document/d/1K9xz8FZyqxr6s4-oCHNdpvFNJIzHIn16uKyFPxJR1uc/edit?usp=drivesdk)  
 [Pixar in a Box with Kitt Hirasaki](https://docs.google.com/document/d/1jorB5GBv9eOgirIVw2BDCoU7QmvxXSWXyHzD7I3wzkU/edit?usp=drivesdk)  
-[Sam Lambert on Github](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
+[Sam Lambert on Github Engineering](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
+[Fast Columnar Processing with Uwe Korn](https://docs.google.com/document/d/1KnYCTy2LuazifP8Z1wdnxdG-_ez5MvHTdSvHUafKTuc/edit#)
 
 
 ### Upcoming Shows
@@ -39,8 +40,8 @@ Recommended Strategies:
 [Database Identity Crisis with Peter Bailis](https://docs.google.com/document/d/17wUa4gmEV3hiH_N437VFIjc2ZO7QrgtKWKxU6JrF3sE/edit?usp=sharing)  
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
 Untapt and Fintech  
-Peter Bailis  
-Julius Volz  
-The Art of Monitoring with James Turnbull  
-Mikael on aCast  
+Julius Volz on Prometheus    
+[The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)    
+[Mikael on aCast and Podcasting Software](https://docs.google.com/document/d/12Y3j-GMP3Qhezrl5vXU4cfejpEmMlUTED7H2-1InYqQ/edit#)  
 Nick Lee on Making iPhone Run Android  
+Russ Roberts on the Economic Impact of Software
