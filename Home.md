@@ -42,5 +42,3 @@ Recommended Strategies:
 Julius Volz on Prometheus    
 [The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)    
 [Mikael on aCast and Podcasting Software](https://docs.google.com/document/d/12Y3j-GMP3Qhezrl5vXU4cfejpEmMlUTED7H2-1InYqQ/edit#)  
-Nick Lee on Making iPhone Run Android  
-Russ Roberts on the Economic Impact of Software
