@@ -34,11 +34,17 @@ Recommended Strategies:
 [Sam Lambert on Github Engineering](https://docs.google.com/document/d/14skslyWEcSZuCEOSuCp4Jg4nopybGAkorpwzy5UmpU0/edit#)  
 [Fast Columnar Processing with Uwe Korn](https://docs.google.com/document/d/1KnYCTy2LuazifP8Z1wdnxdG-_ez5MvHTdSvHUafKTuc/edit#)  
 [Database Identity Crisis with Peter Bailis](https://docs.google.com/document/d/17wUa4gmEV3hiH_N437VFIjc2ZO7QrgtKWKxU6JrF3sE/edit?usp=sharing)  
+[Mikael on aCast and Podcasting Software](https://docs.google.com/document/d/12Y3j-GMP3Qhezrl5vXU4cfejpEmMlUTED7H2-1InYqQ/edit#)  
 
 
-### Upcoming Shows
+### Upcoming Shows (comments welcome)
+[Clojure with Alex Miller](https://docs.google.com/document/d/1wlIUm28jyGZajdO7OuoaL079kFo6EaCtR2usAWQWMls/edit#)  
+[Kubernetes Anniversary with Craig Mcluckie](https://docs.google.com/document/d/1tO-1gPRI-a1nB4xt7G13yogewFdsTJHr1A0UW5ocK1E/edit#)  
 [Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)   
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
 Julius Volz on Prometheus    
-[The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)    
-[Mikael on aCast and Podcasting Software](https://docs.google.com/document/d/12Y3j-GMP3Qhezrl5vXU4cfejpEmMlUTED7H2-1InYqQ/edit#)  
+[The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)  
+Docker + Minecraft with Aditya Gupta
+Industries of the Future with Alec Ross
+Distributed Tracing with Reshmi Krishna
+Distributed Postgres with Craig of Citus Data
