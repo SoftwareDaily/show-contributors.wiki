@@ -44,7 +44,7 @@ Recommended Strategies:
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
 Julius Volz on Prometheus    
 [The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)  
-Docker + Minecraft with Aditya Gupta
-Industries of the Future with Alec Ross
-Distributed Tracing with Reshmi Krishna
+Docker + Minecraft with Aditya Gupta  
+Industries of the Future with Alec Ross  
+Distributed Tracing with Reshmi Krishna  
 Distributed Postgres with Craig of Citus Data
