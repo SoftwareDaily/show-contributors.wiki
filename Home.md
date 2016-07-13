@@ -20,11 +20,6 @@ Recommended Strategies:
 * YouTube videos of the guest are a great source of questions
 
 ### Finished Outlines (for examples)
-[Scalable Architecture with Lee Atchison](https://docs.google.com/document/d/1gjUnRmEfIgKPDkhJD4_wkMIrvrTwEn45PfyaEXVdsHs/edit#)  
-[Kubernetes and GRPC with Sandeep Dinesh](https://docs.google.com/document/d/1BtiWrC5fCvIFz8lieGGezEUTsXu0c2rpw7Mq5qyw3d8/edit)  
-[KubeCloud with Martin and Kasper](https://docs.google.com/document/d/1vTIAC02Q3KalxBbUPoEsN0mpsa7VjTHq_CKf_1ySA94/edit?usp=sharing)  
-[Schedulers with Adrian Cockcroft ](https://docs.google.com/document/d/1EE_MdwPF463OJIndqPEQ5Svl7OY0uw3t6_LsVX2vjOk/edit?usp=sharing)    
-[Salary Negotiation with Haseeb](https://docs.google.com/document/d/1e6gaRbfyl-dDXJs--qbNispMgzEtNIIq-sPRKpFY60A/edit?usp=sharing)  
 [Pindrop Security with Chris Halaschek](https://docs.google.com/document/d/11pCHlDzKyFT-qLNVlH5V1EqSl7_LFkomb874vwh179Y/edit)  
 [Cassandra with Jon Haddad](https://docs.google.com/document/d/15xjUvYSI0-mumDAanOESD8CRjF15j_Cb4l2VbmwAMhs/edit#)  
 [OSCON with Rachel Roumeliotis](https://docs.google.com/document/d/1cnLHSDR8MGI6FUCvUWfj57BF1g2Svcunu1LsrjoUxAs/edit)  
@@ -35,16 +30,16 @@ Recommended Strategies:
 [Fast Columnar Processing with Uwe Korn](https://docs.google.com/document/d/1KnYCTy2LuazifP8Z1wdnxdG-_ez5MvHTdSvHUafKTuc/edit#)  
 [Database Identity Crisis with Peter Bailis](https://docs.google.com/document/d/17wUa4gmEV3hiH_N437VFIjc2ZO7QrgtKWKxU6JrF3sE/edit?usp=sharing)  
 [Mikael on aCast and Podcasting Software](https://docs.google.com/document/d/12Y3j-GMP3Qhezrl5vXU4cfejpEmMlUTED7H2-1InYqQ/edit#)  
+[Clojure with Alex Miller](https://docs.google.com/document/d/1wlIUm28jyGZajdO7OuoaL079kFo6EaCtR2usAWQWMls/edit#)  
+[Kubernetes Anniversary with Craig Mcluckie](https://docs.google.com/document/d/1tO-1gPRI-a1nB4xt7G13yogewFdsTJHr1A0UW5ocK1E/edit#)  
 
 
 ### Upcoming Shows (comments welcome)
-[Clojure with Alex Miller](https://docs.google.com/document/d/1wlIUm28jyGZajdO7OuoaL079kFo6EaCtR2usAWQWMls/edit#)  
-[Kubernetes Anniversary with Craig Mcluckie](https://docs.google.com/document/d/1tO-1gPRI-a1nB4xt7G13yogewFdsTJHr1A0UW5ocK1E/edit#)  
 [Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)   
 [Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
 Julius Volz on Prometheus    
 [The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)  
-Docker + Minecraft with Aditya Gupta  
-Industries of the Future with Alec Ross  
-Distributed Tracing with Reshmi Krishna  
+[Docker + Minecraft with Aditya Gupta](https://docs.google.com/document/d/1UHVrPB93p7gIVq2tAdoDGG8i80z-7WPHZbfgIVJC7JY/edit?usp=sharing)  
+[Industries of the Future with Alec Ross](https://docs.google.com/document/d/1EdmSxZFSoLohpDcmITz5C1pWwqxvDWLP07FAApcrP8w/edit?usp=sharing)  
+[Distributed Tracing with Reshmi Krishna](https://docs.google.com/document/d/1k5uXrl9flOu8eoGnu0LnMHWQon-V5pEwKqEsdGMMUps/edit?usp=sharing)  
 Distributed Postgres with Craig of Citus Data
