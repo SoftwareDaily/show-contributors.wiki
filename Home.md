@@ -15,7 +15,6 @@ Conduct:
 [Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
 [unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)
 [PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)
-
 [Apache Beam with Frances Perry](https://docs.google.com/document/d/1Oec35Sccn0cqI42YU9XtLEkiWv06Gm7b3D5GeqPyT2E/edit?usp=sharing)  
 [Cloud Security with Troy Hunt](https://docs.google.com/document/d/19pSDv7QibTraNY9lqNCCtFZ7CRyHD1ewZX2Q5owjN0Y/edit?usp=sharing)  
 [Sales and Machine Learning with Per Harald](https://docs.google.com/document/d/1epFMeA6MWsfN1DoOrfXxUQNvLLMOlLgDcCA_8qV2ZXw/edit?usp=sharing)  
