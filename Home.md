@@ -1,24 +1,14 @@
 # Software Engineering Daily
 ## Hosts and Collaborators Wiki
 
-This wiki is for you if:
-* you have questions for the guests of Software Engineering Daily
-* you are interested in hosting an episode of Software Engineering Daily
-
-**In both cases, do the following:**  
-1. Sign up for [this Google Group](https://groups.google.com/forum/#!forum/software-daily-outlines) and [Slack Channel](http://softwaredaily.herokuapp.com/)  
-2. Check out links to outlines below, and contribute! If there is a show where the outline has not yet been started, feel free to jump on it!
+Check out links to outlines below, and contribute! If there is a show where the outline has not yet been started, feel free to jump on it!
 
 **If you are interested in being a host:**  
-3. After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com
+After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com
 
 Conduct:
 * If you want to add notes and comments that aren't fully formed questions, please leave _comments_.
 * If you have well-formed questions, please edit the document!
-
-Recommended Strategies:
-* YouTube videos of the guest are a great source of questions 
-
 
 ### Upcoming Shows (comments welcome)
 [Odd Networks with Kris Walker](https://docs.google.com/document/d/1JSIzB1Bnq3-9ttIQrwbLISRpbZOZgApJESOQMOqpf0U/edit?usp=sharing)  
