@@ -17,7 +17,21 @@ Conduct:
 * If you have well-formed questions, please edit the document!
 
 Recommended Strategies:
-* YouTube videos of the guest are a great source of questions
+* YouTube videos of the guest are a great source of questions 
+
+
+### Upcoming Shows (comments welcome)
+[Odd Networks with Kris Walker](https://docs.google.com/document/d/1JSIzB1Bnq3-9ttIQrwbLISRpbZOZgApJESOQMOqpf0U/edit?usp=sharing)  
+[Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
+[unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)     
+[PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)
+[Apache Beam with Frances Perry](https://docs.google.com/document/d/1Oec35Sccn0cqI42YU9XtLEkiWv06Gm7b3D5GeqPyT2E/edit?usp=sharing)[Cloud Security with Troy Hunt](https://docs.google.com/document/d/19pSDv7QibTraNY9lqNCCtFZ7CRyHD1ewZX2Q5owjN0Y/edit?usp=sharing)  
+[Sales and Machine Learning with Per Harald](https://docs.google.com/document/d/1epFMeA6MWsfN1DoOrfXxUQNvLLMOlLgDcCA_8qV2ZXw/edit?usp=sharing)  
+[Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)   
+[Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)     
+[Distributed Tracing with Reshmi Krishna](https://docs.google.com/document/d/1k5uXrl9flOu8eoGnu0LnMHWQon-V5pEwKqEsdGMMUps/edit?usp=sharing)  
+Distributed Postgres with Craig of Citus Data
+
 
 ### Finished Outlines (for examples)
 [Pindrop Security with Chris Halaschek](https://docs.google.com/document/d/11pCHlDzKyFT-qLNVlH5V1EqSl7_LFkomb874vwh179Y/edit)  
@@ -34,13 +48,4 @@ Recommended Strategies:
 [Kubernetes Anniversary with Craig Mcluckie](https://docs.google.com/document/d/1tO-1gPRI-a1nB4xt7G13yogewFdsTJHr1A0UW5ocK1E/edit#)  
 [The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)  
 [Docker + Minecraft with Aditya Gupta](https://docs.google.com/document/d/1UHVrPB93p7gIVq2tAdoDGG8i80z-7WPHZbfgIVJC7JY/edit?usp=sharing)  
-[Industries of the Future with Alec Ross](https://docs.google.com/document/d/1EdmSxZFSoLohpDcmITz5C1pWwqxvDWLP07FAApcrP8w/edit?usp=sharing)   
-
-
-### Upcoming Shows (comments welcome)
-[Cloud Native Computing Foundation with Chris Anisczyk](https://docs.google.com/document/d/14U0wfERx-y8hBhdgCJUOanxHpObbImYgkW2-AigAynY/edit)   
-[Cloud Foundry with X](https://docs.google.com/document/d/1gv4q_PdwXi8yDRfzlx3zFNXG_p35pJnxxuu162UeFDA/edit#heading=h.sqh7akyzyohq)  
-Julius Volz on Prometheus     
-[Distributed Tracing with Reshmi Krishna](https://docs.google.com/document/d/1k5uXrl9flOu8eoGnu0LnMHWQon-V5pEwKqEsdGMMUps/edit?usp=sharing)  
-Distributed Postgres with Craig of Citus Data
-[PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)
+[Industries of the Future with Alec Ross](https://docs.google.com/document/d/1EdmSxZFSoLohpDcmITz5C1pWwqxvDWLP07FAApcrP8w/edit?usp=sharing)  
