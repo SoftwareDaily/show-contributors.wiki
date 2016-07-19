@@ -43,3 +43,4 @@ Recommended Strategies:
 Julius Volz on Prometheus     
 [Distributed Tracing with Reshmi Krishna](https://docs.google.com/document/d/1k5uXrl9flOu8eoGnu0LnMHWQon-V5pEwKqEsdGMMUps/edit?usp=sharing)  
 Distributed Postgres with Craig of Citus Data
+[PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)
