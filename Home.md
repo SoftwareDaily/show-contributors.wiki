@@ -10,7 +10,7 @@ Conduct:
 * If you want to add notes and comments that aren't fully formed questions, please leave _comments_.
 * If you have well-formed questions, please edit the document!
 
-### Upcoming Shows (comments welcome)
+### Upcoming Shows
 [Odd Networks with Kris Walker](https://docs.google.com/document/d/1JSIzB1Bnq3-9ttIQrwbLISRpbZOZgApJESOQMOqpf0U/edit?usp=sharing)  
 [Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
 [unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)     
