@@ -11,7 +11,7 @@ Conduct:
 * If you have well-formed questions, please edit the document!
 
 ### Upcoming Shows
-[GraphQL as a Service](https://docs.google.com/document/d/1bCCAIfayp2kCFu6IK3VHYQi7jBBHlYmeN7-W2nRGozk/edit?usp=sharing)
+[GraphQL as a Service](https://docs.google.com/document/d/1bCCAIfayp2kCFu6IK3VHYQi7jBBHlYmeN7-W2nRGozk/edit?usp=sharing)  
 [unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)  
 [PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)  
 [Apache Beam with Frances Perry](https://docs.google.com/document/d/1Oec35Sccn0cqI42YU9XtLEkiWv06Gm7b3D5GeqPyT2E/edit?usp=sharing)  
