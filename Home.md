@@ -11,8 +11,7 @@ Conduct:
 * If you have well-formed questions, please edit the document!
 
 ### Upcoming Shows
-[Odd Networks with Kris Walker](https://docs.google.com/document/d/1JSIzB1Bnq3-9ttIQrwbLISRpbZOZgApJESOQMOqpf0U/edit?usp=sharing)  
-[Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
+[GraphQL as a Service](https://docs.google.com/document/d/1bCCAIfayp2kCFu6IK3VHYQi7jBBHlYmeN7-W2nRGozk/edit?usp=sharing)
 [unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)  
 [PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)  
 [Apache Beam with Frances Perry](https://docs.google.com/document/d/1Oec35Sccn0cqI42YU9XtLEkiWv06Gm7b3D5GeqPyT2E/edit?usp=sharing)  
@@ -40,3 +39,5 @@ Distributed Postgres with Craig of Citus Data
 [The Art of Monitoring with James Turnbull](https://docs.google.com/document/d/1DzmMdrmfjziZdmvBe2NeNgMK6Z-OdRq9LKlUefzYkOM/edit#)  
 [Docker + Minecraft with Aditya Gupta](https://docs.google.com/document/d/1UHVrPB93p7gIVq2tAdoDGG8i80z-7WPHZbfgIVJC7JY/edit?usp=sharing)  
 [Industries of the Future with Alec Ross](https://docs.google.com/document/d/1EdmSxZFSoLohpDcmITz5C1pWwqxvDWLP07FAApcrP8w/edit?usp=sharing)  
+[Odd Networks with Kris Walker](https://docs.google.com/document/d/1JSIzB1Bnq3-9ttIQrwbLISRpbZOZgApJESOQMOqpf0U/edit?usp=sharing)  
+[Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
