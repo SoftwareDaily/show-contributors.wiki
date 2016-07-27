@@ -4,7 +4,7 @@
 **If you are interested in being a host:**  
 1. Hang out in the Slack channel (join at http://softwaredaily.herokuapp.com/)  
 2. When you see an outline posted in #general, add suggestions  
-3. After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com
+3. After contributing to several outlines and getting an understanding of the preparation process, send an email to softwareengineeringdaily@gmail.com detailing what kind of show you want to do and who you want to interview
 
 Conduct:
 * If you want to add notes and comments that aren't fully formed questions, please leave _comments_.
