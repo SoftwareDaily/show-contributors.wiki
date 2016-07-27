@@ -16,4 +16,3 @@ Conduct:
 [Prometheus with Julius Volz](https://docs.google.com/document/d/1CYD3NbkYjRtfIpfu2ippc1NnWCRyX2E2KOwepxtrgZw/edit?usp=sharing)  
 [GraphQL as a Service](https://docs.google.com/document/d/1bCCAIfayp2kCFu6IK3VHYQi7jBBHlYmeN7-W2nRGozk/edit?usp=sharing)  
 [unikernels and unik](https://docs.google.com/document/d/1A4k3GSbEbS0N3sBh0TQMDFw52GaD_n9yxBVEDHtFhvQ/edit?usp=sharing)  
-[PyData Stack with Peter Wang](https://docs.google.com/document/d/1ICs3RjAwnawcu-Ql-SSRg9dUpwTyipO-5uVGz3dCM0M/edit)  
